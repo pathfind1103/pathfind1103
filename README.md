@@ -1,16 +1,28 @@
-## Hi there 👋
+# Кирилл Карташов
 
-<!--
-**pathfind1103/pathfind1103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java-разработчик с высшим математическим образованием. Профессиональные интересы: backend-разработка, проектирование архитектуры приложений и экосистема Spring.
 
-Here are some ideas to get you started:
+Имею практический опыт нагрузочного тестирования и анализа производительности многокомпонентных систем.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Технологии
+
+- **Backend:** Java, Spring Boot, REST API, Hibernate
+- **Базы данных и брокеры сообщений:** PostgreSQL, Redis, Apache Kafka
+- **Инструменты разработки:** Git, Gradle, Maven, Docker, JUnit
+- **Нагрузочное тестирование:** Apache JMeter, Groovy, Grafana, InfluxDB
+
+## Основные проекты
+
+| Проект | Описание |
+| --- | --- |
+| [Deal Radar](https://github.com/pathfind1103/deal-radar) | Агрегатор цен с параллельным опросом HTTP API на виртуальных потоках и обработкой отказов |
+| [Incident Radar](https://github.com/pathfind1103/incident-radar) | Анализатор логов NGINX с потоковой обработкой данных и генерацией статистических отчётов |
+| [MoodCover](https://github.com/pathfind1103/mood-cover) | Многопоточный генератор Fractal Flame с бенчмарком производительности |
+| [Cashback Merge](https://github.com/pathfind1103/cashback-merge) | Симулятор акции с кешбэком и настраиваемыми правилами начисления наград |
+
+## Образование
+
+- **ВГУ:** Математика. Компьютерные науки
+- **Т-Академия:** «Разработка ПО», направление Java
+- **Т-Банк:** Алгоритмы и структуры данных
+- **ЛАНИТ:** Школа нагрузочного тестирования
